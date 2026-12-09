@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://kevenvieira.me"><img src="./assets/profile-cover.svg" alt="Keven Vieira — UI Designer e Designer Gráfico, São Paulo, Brasil" width="100%"></a>
+  <a href="https://kevenvieira.me"><img src="./assets/design-craft.png" alt="DESIGN CRAFT. — Keven Vieira, UI Designer e Designer Gráfico" width="100%"></a>
 </div>
 
 <p align="center">
