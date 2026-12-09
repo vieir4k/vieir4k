@@ -1,11 +1,11 @@
 <div align="center">
-  <a href="https://kevenvieira.me"><img src="./assets/design-craft.png" alt="DESIGN CRAFT. — Keven Vieira, UI Designer e Designer Gráfico" width="100%"></a>
+  <a href="https://kevenvieira.me"><img src="./assets/design-craft-centered.svg" alt="DESIGN CRAFT. — Keven Vieira, UI Designer e Designer Gráfico" width="100%"></a>
 </div>
 
 <p align="center">
-  <a href="https://kevenvieira.me"><strong>Portfólio ↗</strong></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/kevenvieira/">LinkedIn ↗</a> &nbsp;·&nbsp;
-  <a href="https://www.behance.net/kevenvieira">Behance ↗</a>
+  <a href="https://kevenvieira.me"><img src="./assets/link-portfolio.svg" width="145" height="40" alt="Portfólio"></a>
+  <a href="https://www.linkedin.com/in/kevenvieira/"><img src="./assets/link-linkedin.svg" width="145" height="40" alt="LinkedIn"></a>
+  <a href="https://www.behance.net/kevenvieira"><img src="./assets/link-behance.svg" width="145" height="40" alt="Behance"></a>
 </p>
 
 ## / Sobre mim
