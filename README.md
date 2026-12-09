@@ -1,5 +1,6 @@
 <div align="center">
-  <img src="./assets/design-craft-card.svg" alt="DESIGN CRAFT. — Keven Vieira, UI Designer e Designer Gráfico" width="100%"><br><a href="https://kevenvieira.me"><img src="./assets/nav-portfolio.svg" width="40.4%" alt="Portfólio"></a><a href="https://www.linkedin.com/in/kevenvieira/"><img src="./assets/nav-linkedin.svg" width="19.2%" alt="LinkedIn"></a><a href="https://www.behance.net/kevenvieira"><img src="./assets/nav-behance.svg" width="40.4%" alt="Behance"></a>
+  <img align="top" src="./assets/design-craft-card.svg" alt="DESIGN CRAFT. — Keven Vieira, UI Designer e Designer Gráfico" width="100%"></div>
+<div align="center"><a href="https://kevenvieira.me"><img align="top" src="./assets/nav-portfolio.svg" width="40.4%" alt="Portfólio"></a><a href="https://www.linkedin.com/in/kevenvieira/"><img align="top" src="./assets/nav-linkedin.svg" width="19.2%" alt="LinkedIn"></a><a href="https://www.behance.net/kevenvieira"><img align="top" src="./assets/nav-behance.svg" width="40.4%" alt="Behance"></a>
 </div>
 
 ## / Sobre mim
