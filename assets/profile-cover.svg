@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="270" viewBox="0 0 960 270" role="img" aria-labelledby="title desc">
+  <title id="title">Keven Vieira — UI Designer e Designer Gráfico</title>
+  <desc id="desc">Interfaces e comunicação visual. São Paulo, Brasil.</desc>
+  <rect width="960" height="270" rx="12" fill="#151515"/>
+  <g fill="none" stroke="#292929" stroke-width="1">
+    <path d="M700 0V270M760 0V270M820 0V270M880 0V270M940 0V270"/>
+    <path d="M640 58H960M640 116H960M640 174H960M640 232H960"/>
+    <circle cx="838" cy="135" r="90"/>
+    <circle cx="838" cy="135" r="54"/>
+    <path d="M748 135H928M838 45V225"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <circle cx="43" cy="43" r="4" fill="#ef4747"/>
+    <text x="56" y="47" font-size="13" letter-spacing="2.1" fill="#b8b8b8">PORTFÓLIO PROFISSIONAL</text>
+    <text x="39" y="127" font-size="65" font-weight="700" letter-spacing="-3" fill="#f4f4f4">Keven Vieira</text>
+    <text x="43" y="168" font-size="23" font-weight="500" fill="#f4f4f4">UI Designer · Designer Gráfico</text>
+    <path d="M43 192H630" stroke="#3b3b3b"/>
+    <text x="43" y="222" font-size="15" fill="#b8b8b8">Interfaces digitais · Web Design · Comunicação visual</text>
+    <text x="43" y="244" font-size="12" fill="#b8b8b8">São Paulo, Brasil</text>
+    <circle cx="838" cy="135" r="8" fill="#ef4747"/>
+  </g>
+</svg>
