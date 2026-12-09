@@ -1,13 +1,13 @@
 <div align="center">
   <img align="top" src="./assets/design-craft-card.svg" alt="DESIGN CRAFT. — Keven Vieira, UI Designer e Designer Gráfico" width="100%"></div>
-<div align="center"><a href="https://kevenvieira.me"><img align="top" src="./assets/nav-portfolio.svg" width="40.4%" alt="Portfólio"></a><a href="https://www.linkedin.com/in/kevenvieira/"><img align="top" src="./assets/nav-linkedin.svg" width="19.2%" alt="LinkedIn"></a><a href="https://www.behance.net/kevenvieira"><img align="top" src="./assets/nav-behance.svg" width="40.4%" alt="Behance"></a>
+<div align="center"><a href="https://kevenvieira.me"><img align="top" src="./assets/nav-portfolio.svg" width="40.4%" alt="Acessar portfólio de Keven Vieira"></a><a href="https://www.linkedin.com/in/kevenvieira/"><img align="top" src="./assets/nav-linkedin.svg" width="19.2%" alt="Perfil profissional de Keven Vieira no LinkedIn"></a><a href="https://www.behance.net/kevenvieira"><img align="top" src="./assets/nav-behance.svg" width="40.4%" alt="Projetos de Keven Vieira no Behance"></a>
 </div>
 
 ## / Sobre mim
 
 Sou **UI Designer e Designer Gráfico**, formado em Publicidade e Propaganda. Minha atuação combina design de interfaces para sites, aplicativos e dashboards com comunicação visual para campanhas digitais e impressas.
 
-Trabalho com prototipação, layouts responsivos, componentes e Design Systems, com atenção à hierarquia visual, à usabilidade e à consistência. Utilizo o GitHub como espaço para organizar projetos, documentar ideias e explorar ferramentas que apoiam meu processo de design.
+Trabalho com prototipação, layouts responsivos, componentes e Design Systems, com atenção à hierarquia visual, à acessibilidade, à usabilidade e à consistência. Utilizo o GitHub como espaço para organizar projetos, documentar ideias e explorar ferramentas que apoiam meu processo de design.
 
 ## / Projetos selecionados
 
